@@ -1,0 +1,8 @@
+Parcel_ID,Origin_City,Destination_City,Delivery_Days,Shipment_Status,Delivery_Cost
+P101,Mumbai,Pune,2.0,Delivered,250.0
+P102,Delhi,Jaipur,4.0,In Transit,450.0
+P103,Mumbai,Nashik,3.0,Delivered,300.0
+P104,Pune,Mumbai,3.0,Pending,200.0
+P105,Delhi,Unknown,5.0,Delivered,500.0
+P106,Chennai,Bengaluru,3.0,Delivered,600.0
+P107,Mumbai,Surat,3.0,Pending,375.0
